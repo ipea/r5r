@@ -13,7 +13,6 @@
 ^inst/extdata/.*/.*\.mapdb\.p$
 ^\.github$
 ^inst/img
-^inst/jar/r5-.*\.jar$
 ^man/figures
 ^cran-comments\.md$
 ^rjavaenv$
@@ -23,3 +22,6 @@
 ^inst/extdata/.*/gtfs_errors\.csv$
 ^inst/extdata/.*/network_settings\.json$
 stackdump$
+^java/.*/build/.*$
+^java/r5/src/test/.*$
+^inst/r5r.jar$
