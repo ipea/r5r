@@ -27,10 +27,10 @@ jobs:
       - name: Set custom temp directory (Windows only)
         if: runner.os == 'Windows'
         run: |
-          New-Item -ItemType Directory -Force -Path "${{ github.workspace }}\r-tmp"
-          echo "TMPDIR=${{ github.workspace }}\r-tmp" >> $env:GITHUB_ENV
-          echo "TEMP=${{ github.workspace }}\r-tmp" >> $env:GITHUB_ENV
-          echo "TMP=${{ github.workspace }}\r-tmp" >> $env:GITHUB_ENV
+          New-Item -ItemType Directory -Force -Path "D:\r-tmp"
+          echo "TMPDIR=D:\r-tmp" >> $env:GITHUB_ENV
+          echo "TEMP=D:\r-tmp" >> $env:GITHUB_ENV
+          echo "TMP=D:\r-tmp" >> $env:GITHUB_ENV
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0
