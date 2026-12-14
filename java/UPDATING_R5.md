@@ -1,0 +1,1 @@
+The `r5` subdirectory here is a git submodule. Do not edit code in it directly. To update the R5 version used by r5r, `cd` into `java/r5`, run `git fetch`, then `git checkout TAG_OR_COMMIT_HASH`, then commit `java/r5`.

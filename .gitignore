@@ -48,3 +48,6 @@ CLAUDE.local.md
 rjavaenv/
 r-package/inst/extdata/*/gtfs_errors.csv
 bash.exe.stackdump
+
+# built at package build time
+inst/jar/r5r.jar
