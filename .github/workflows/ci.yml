@@ -8,6 +8,10 @@ jobs:
 
     name: R-CMD-check ${{ matrix.config.os }} (R ${{ matrix.config.r }})
 
+    defaults:
+      run:
+        shell: bash 
+
     strategy:
       fail-fast: false
       matrix:
@@ -24,13 +28,6 @@ jobs:
 
     steps:
       # work around temporary directory permission issues on Windows
-      - name: Set custom temp directory (Windows only)
-        if: runner.os == 'Windows'
-        run: |
-          New-Item -ItemType Directory -Force -Path "D:\r-tmp"
-          echo "TMPDIR=D:\r-tmp" >> $env:GITHUB_ENV
-          echo "TEMP=D:\r-tmp" >> $env:GITHUB_ENV
-          echo "TMP=D:\r-tmp" >> $env:GITHUB_ENV
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0
