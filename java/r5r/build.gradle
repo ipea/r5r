@@ -7,7 +7,7 @@ tasks.withType(Jar).configureEach {
     preserveFileTimestamps = false
     reproducibleFileOrder = true
     archiveFileName.set("r5r.jar")
-    destinationDirectory.set(file("../../inst/jar"))
+    destinationDirectory.set(file("../../inst"))
 }
 
 group 'org.ipea'
@@ -82,7 +82,7 @@ dependencies {
     implementation 'com.fasterxml.jackson.core:jackson-core'
     implementation 'com.fasterxml.jackson.core:jackson-databind'
 
-    // Commons Math gives us FastMath, MersenneTwister, and low-discrepancy vector generators.
+    // Commons Math gives us MersenneTwister
     // Remove when random number generation issues are resolved upstream (conveyal/r5#1026)
     implementation 'org.apache.commons:commons-math3:3.0'
 

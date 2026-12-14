@@ -81,7 +81,6 @@ r5r_network <- build_network(data_path)
 }
 \seealso{
 Other Build network:
-\code{\link[=download_r5]{download_r5()}},
 \code{\link[=setup_r5]{setup_r5()}}
 }
 \concept{Build network}
