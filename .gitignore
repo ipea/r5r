@@ -50,4 +50,9 @@ r-package/inst/extdata/*/gtfs_errors.csv
 bash.exe.stackdump
 
 # built at package build time
-inst/jar/r5r.jar
+inst/r5r.jar
+
+# transitory files
+*.mapdb
+*.mapdb.p
+gtfs_errors.csv
