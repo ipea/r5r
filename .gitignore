@@ -34,7 +34,11 @@ r-package/vignettes/*.R
 aws.xml
 docs/
 network_settings.json
-r-package/rjavaenv/
+doc
+Meta
+rjavaenv
+*.log
+revdep
 
 # Claude Code workflow (local state) and machine-local Java setup
 quality_reports/
