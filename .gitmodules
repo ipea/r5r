@@ -1,0 +1,3 @@
+[submodule "java/r5"]
+	path = java/r5
+	url = https://github.com/conveyal/r5.git
