@@ -5,13 +5,11 @@ export(arrival_travel_time_matrix)
 export(build_network)
 export(check_transit_availability)
 export(detailed_itineraries)
-export(download_r5)
 export(expanded_travel_time_matrix)
 export(find_snap)
 export(get_gtfs_errors)
 export(isochrone)
 export(pareto_frontier)
-export(r5r_cache)
 export(r5r_sitrep)
 export(read_fare_structure)
 export(setup_fare_structure)
@@ -23,11 +21,9 @@ export(transit_network_to_sf)
 export(travel_time_matrix)
 export(write_fare_structure)
 importClassesFrom(rJava,jobjRef)
-importFrom(data.table,
-  "%between%",
-  "%chin%",
-  "%like%",
-  ":=",
-  .N
-)
+importFrom(data.table,"%between%")
+importFrom(data.table,"%chin%")
+importFrom(data.table,"%like%")
+importFrom(data.table,":=")
+importFrom(data.table,.N)
 importFrom(lifecycle,deprecated)

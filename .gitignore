@@ -34,7 +34,11 @@ r-package/vignettes/*.R
 aws.xml
 docs/
 network_settings.json
-r-package/rjavaenv/
+doc
+Meta
+rjavaenv
+*.log
+revdep
 
 # Claude Code workflow (local state) and machine-local Java setup
 quality_reports/
@@ -44,3 +48,13 @@ CLAUDE.local.md
 rjavaenv/
 r-package/inst/extdata/*/gtfs_errors.csv
 bash.exe.stackdump
+
+# built at package build time
+inst/r5r.jar
+
+# transitory files
+*.mapdb
+*.mapdb.p
+gtfs_errors.csv
+
+java/*/bin
