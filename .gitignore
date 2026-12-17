@@ -56,3 +56,5 @@ inst/r5r.jar
 *.mapdb
 *.mapdb.p
 gtfs_errors.csv
+
+java/*/bin
