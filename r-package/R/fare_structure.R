@@ -434,13 +434,12 @@ assert_fare_structure <- function(fare_structure) {
       fare_structure$fares_per_route$route_id,
       any.missing = FALSE
     )
+    # GTFS requires only one of the two route names, so either can be missing
     checkmate::expect_character(
-      fare_structure$fares_per_route$route_short_name,
-      any.missing = FALSE
+      fare_structure$fares_per_route$route_short_name
     )
     checkmate::expect_character(
-      fare_structure$fares_per_route$route_long_name,
-      any.missing = FALSE
+      fare_structure$fares_per_route$route_long_name
     )
     checkmate::expect_character(
       fare_structure$fares_per_route$mode,

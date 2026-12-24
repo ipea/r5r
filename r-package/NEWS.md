@@ -1,5 +1,9 @@
 # r5r (development version)
 
+**Bug fixes**
+
+- A `fare_structure` with routes that have no `route_short_name` or no `route_long_name` no longer raises an error. GTFS requires only one of them. Closes [#614](https://github.com/ipea/r5r/issues/614).
+
 # r5r 2.5.0
 
 **Major changes**
