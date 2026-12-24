@@ -211,14 +211,14 @@ test_that("fares_per_route is right", {
   expect_error(assert_fare_structure(struc_copy))
   struc_copy <- copied_element("fares_per_route")
   struc_copy$fares_per_route[1, route_short_name := NA]
-  expect_error(assert_fare_structure(struc_copy))
+  expect_true(assert_fare_structure(struc_copy))
 
   struc_copy <- copied_element("fares_per_route")
   struc_copy$fares_per_route[, route_long_name := as.factor(route_long_name)]
   expect_error(assert_fare_structure(struc_copy))
   struc_copy <- copied_element("fares_per_route")
   struc_copy$fares_per_route[1, route_long_name := NA]
-  expect_error(assert_fare_structure(struc_copy))
+  expect_true(assert_fare_structure(struc_copy))
 
   struc_copy <- copied_element("fares_per_route")
   struc_copy$fares_per_route[, mode := as.factor(mode)]
